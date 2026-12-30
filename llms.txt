@@ -16,7 +16,7 @@ OwnerFirst sets up and runs Google profiles, review requests, missed-call text-b
 
 ## Service area
 
-- London, Brampton (head office), Kitchener-Waterloo and Ottawa, Ontario
+- London (head office), Brampton, Kitchener-Waterloo and Ottawa, Ontario
 - Built for 1 to 5 person trades, home services and local shops
 
 ## Pricing (CAD)
@@ -51,4 +51,4 @@ The client owns their phone number, domain, website, Google Business Profile, re
 
 - Website: https://ownerfirst.ca
 - Email: info@ownerfirst.ca
-- Head office: 2309 Embleton Road, Brampton ON L6Y 0G2
+- Head office: 120 Centre Street, London ON
