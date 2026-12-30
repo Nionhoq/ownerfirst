@@ -13,11 +13,14 @@
 <meta property="og:url" content="https://ownerfirst.ca/" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="OwnerFirst" />
-<meta property="og:image" content="https://ownerfirst.ca/logo.svg" />
-<meta name="twitter:card" content="summary" />
+<meta property="og:image" content="https://ownerfirst.ca/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="OwnerFirst: Get found. Get more business." />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="OwnerFirst | Get found. Get more business." />
 <meta name="twitter:description" content="OwnerFirst sets up and runs Google profiles, review requests, missed-call text-back and booking for 1 to 5 person Ontario businesses. Flat CAD pricing from CA$199 a month. No contracts. Start with the free 2-minute self-check." />
-<meta name="twitter:image" content="https://ownerfirst.ca/logo.svg" />
+<meta name="twitter:image" content="https://ownerfirst.ca/og-image.png" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -184,7 +187,7 @@
    "name": "Where are you based, and how do I reach you?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "OwnerFirst is proudly Canadian, founded by Nion Hoq, and based in Ontario, with the head office at 120 Centre Street, London. Email info@ownerfirst.ca, try our live demo line at 519-937-8717, or start with the self-check on this page."
+    "text": "OwnerFirst is proudly Canadian, founded by Nion Hoq, and based in Ontario, with the head office at 120 Centre Street, London ON N6J 4X4. Email info@ownerfirst.ca, try our live demo line at 519-937-8717, or start with the self-check on this page."
    }
   }
  ]
@@ -982,7 +985,7 @@
         <details class="rv"><summary>Do you work with Shopify stores?</summary><div class="a">Yes, as a separate fixed-scope job: catalogue cleanup, discount codes, test orders and a clean handover. Packages are CA$499, CA$899 and CA$1,499.</div></details>
         <details class="rv"><summary>How is this different from DIY tools or an agency?</summary><div class="a">DIY tools leave the work with you, and agencies often split it across vendors with unclear scope. OwnerFirst is one system, set up and run for you, at flat prices on this page, with a person reviewing real enquiries every month.</div></details>
         <details class="rv"><summary>Is this software I have to run myself?</summary><div class="a">No. We set up the tools behind the scenes and manage them for you. You approve the words, services and offers.</div></details>
-        <details class="rv"><summary>Where are you based, and how do I reach you?</summary><div class="a">OwnerFirst is proudly Canadian, founded by Nion Hoq, and based in Ontario, with the head office at 120 Centre Street, London. Email info@ownerfirst.ca, try our live demo line at 519-937-8717, or start with the self-check on this page.</div></details>
+        <details class="rv"><summary>Where are you based, and how do I reach you?</summary><div class="a">OwnerFirst is proudly Canadian, founded by Nion Hoq, and based in Ontario, with the head office at 120 Centre Street, London ON N6J 4X4. Email <a href="mailto:info@ownerfirst.ca">info@ownerfirst.ca</a>, try our live demo line at <a href="tel:+15199378717">519-937-8717</a>, or start with the self-check on this page.</div></details>
       </div>
     </div>
   </section>
@@ -1210,7 +1213,7 @@
   }
   function read(){
     st.trade=$("scTrade").value; st.city=$("scCity").value;
-    ["scCalls","scMissed","scJob","scLead","scBook"].forEach(function(f){ st[fields[f]]=Math.max(0,Number($(f).value)||0); });
+    ["scCalls","scMissed","scJob","scLead","scBook"].forEach(function(f){ st[fields[f]]=Math.min(Number($(f).max)||Infinity,Math.max(0,Number($(f).value)||0)); });
     for(var id in opts){ var r=root.querySelector('input[name="'+id+'"]:checked'); if(r) st[map[id]]=r.value; }
   }
   function calc(){
