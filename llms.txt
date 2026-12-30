@@ -16,7 +16,7 @@ OwnerFirst sets up and runs Google profiles, review requests, missed-call text-b
 
 ## Service area
 
-- London (head office), Brampton, Kitchener-Waterloo and Ottawa, Ontario
+- London (head office), Brampton, Mississauga, Kitchener-Waterloo and Ottawa, Ontario
 - Built for 1 to 5 person trades, home services and local shops
 
 ## Pricing (CAD)
