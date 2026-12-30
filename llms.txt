@@ -40,8 +40,7 @@ The client owns their phone number, domain, website, Google Business Profile, re
 
 ## Founder
 
-- Mohammad Ehteshum-ul Hoq (Nion Hoq), integration engineer: 10+ years in IT and 7+ years in EDI and supply-chain integration (X12, EDIFACT, AS2/SFTP, SAP MM/SD, vendor onboarding).
-- Credentials: M.Eng, PMP, AWS Cloud Practitioner, AWS AI Practitioner, RHCSA.
+- Nion Hoq: 10+ years in IT, integration, client delivery, consultancy and business development.
 
 ## Clients and proof
 
