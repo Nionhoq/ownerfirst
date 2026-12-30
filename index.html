@@ -651,6 +651,16 @@
   .privacy-more[open] summary::after{content:" ×"}
   .plans-extras{grid-template-columns:repeat(3,minmax(0,1fr))}
   @media(max-width:900px){.plans-extras{grid-template-columns:minmax(0,1fr)}}
+
+  .demo-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2rem;align-items:center}
+  @media(max-width:900px){.demo-grid{grid-template-columns:minmax(0,1fr)}}
+  .demo-call h2{font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.02em;line-height:1.1;margin:.4rem 0 1rem}
+  .demo-call .lede{color:var(--ink2);max-width:36rem}
+  .demo-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+  .demo-btn{width:100%;justify-content:center;font-size:1.1rem}
+  .demo-steps{margin:1.1rem 0 1rem;padding-left:1.2rem;color:var(--ink2)}
+  .demo-steps li{margin:.35rem 0}
+  .demo-card a:not(.btn){color:var(--terra);font-weight:700}
 </style>
 </head>
 <body>
@@ -811,6 +821,26 @@
             </form>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO LINE: hear it answer -->
+  <section class="sec demo-call" id="demo-call" style="padding-top:.5rem">
+    <div class="wrap demo-grid">
+      <div class="rv">
+        <p class="kicker">Try it before you buy</p>
+        <h2>Hear how your calls <span class="hl">would be answered.</span></h2>
+        <p class="lede">Call our demo line and talk to it the way your customers would. It is the same kind of answering we set up for your shop.</p>
+      </div>
+      <div class="rv demo-card">
+        <a class="btn btn-terra demo-btn" href="tel:+15199378717">Call 519-937-8717</a>
+        <ol class="demo-steps">
+          <li>Ask about a job, like a leaking tap or a furnace that won&#8217;t start.</li>
+          <li>Ask for a price or a time to come out.</li>
+          <li>Listen for how it takes your details for a callback.</li>
+        </ol>
+        <p class="pc-sub"><a href="call/">What the demo line does</a> &#183; <a href="#self-check">Start the 2-minute self-check</a></p>
       </div>
     </div>
   </section>
