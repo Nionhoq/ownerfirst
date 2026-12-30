@@ -29,6 +29,7 @@
   "slogan": "Get found. Get more business.",
   "priceRange": "CA$199 to CA$499 a month",
   "email": "info@ownerfirst.ca",
+  "founder": { "@type": "Person", "name": "Mohammad Ehteshum-ul Hoq", "alternateName": "Nion Hoq", "jobTitle": "Founder and integration engineer", "knowsAbout": ["EDI", "X12", "EDIFACT", "AS2", "SFTP", "SAP MM", "SAP SD", "Vendor onboarding", "Supply-chain integration"] },
   "areaServed": [
     { "@type": "City", "name": "London, Ontario" },
     { "@type": "City", "name": "Brampton, Ontario" },
@@ -94,6 +95,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "The self-check takes two minutes and uses only your own answers. The free audit is a visual report by email on how you look today and where jobs are leaking. The optional CA$495 Options Audit is for a messy setup, like suspended or duplicate listings or a broken site: a full written plan with exact scope and costs, credited in full toward setup if you start within 30 days."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is not included in OwnerFirst plans?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Paid ad spend and custom software builds are not included in any plan. If you run ads, you pay the ad platform directly, and we make sure the calls and enquiries they bring are answered and followed up."
    }
   },
   {
@@ -173,7 +182,7 @@
    "name": "Where are you based, and how do I reach you?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "OwnerFirst is proudly Canadian and based in Ontario, with the head office at 2309 Embleton Road, Brampton. Email info@ownerfirst.ca, try our live demo line at 519-937-8717, or start with the self-check on this page."
+    "text": "OwnerFirst is proudly Canadian, founded by Mohammad Ehteshum-ul Hoq (Nion Hoq), and based in Ontario, with the head office at 2309 Embleton Road, Brampton. Email info@ownerfirst.ca, try our live demo line at 519-937-8717, or start with the self-check on this page."
    }
   }
  ]
@@ -307,7 +316,7 @@
   .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:calc(var(--d,0)*90ms)}
   .in{opacity:1;transform:none}
   .kicker{font-family:var(--mono);font-size:.78rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--terra);display:flex;align-items:center;gap:.6rem}
-  .kicker::before{content:"";width:26px;height:2px;background:var(--terra)}
+  .kicker::before{content:"";width:7px;height:7px;border-radius:2px;transform:rotate(45deg);background:var(--terra);flex:none}
   h2{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.06;letter-spacing:-.025em;font-weight:900;margin:.7rem 0 1rem}
   h2 .hl{color:var(--terra)}
   .lede{font-size:1.13rem;color:var(--ink2);max-width:58ch;margin:0}
@@ -434,7 +443,7 @@
   .compare-card ul{margin:0;padding:0;list-style:none}
   .compare-card ul li{padding:.55rem 0 .55rem 1.7rem;position:relative;border-top:1px solid var(--line);font-size:.97rem}
   .compare-card.us ul li{border-top-color:rgba(255,255,255,.12)}
-  .compare-card ul li::before{content:"—";position:absolute;left:.1rem;color:var(--ink3)}
+  .compare-card ul li::before{content:"›";position:absolute;left:.1rem;color:var(--ink3)}
   .compare-card.us ul li::before{content:"✓";color:var(--green-bright);font-weight:900}
 
   /* current partnership */
@@ -512,7 +521,7 @@
   .guarantee-box ul{margin:0;padding:0;list-style:none;display:grid;gap:.55rem}
   .guarantee-box ul li{padding-left:1.6rem;position:relative;font-size:.96rem;line-height:1.5;color:var(--ink2)}
   .guarantee-box ul li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
-  .guarantee-box.conditions ul li::before{content:"—";color:var(--terra);font-weight:700}
+  .guarantee-box.conditions ul li::before{content:"›";color:var(--terra);font-weight:700}
   .guarantee-box p{margin:.7rem 0 0;font-size:.9rem;color:var(--ink3);line-height:1.55}
   .guarantee-note{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--ink2);line-height:1.6;max-width:72ch}
   .guarantee-note strong{color:var(--ink)}
@@ -629,12 +638,12 @@
   .about-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:2rem;align-items:center}
   @media(max-width:900px){.about-grid{grid-template-columns:minmax(0,1fr)}}
   .about h2{font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.02em;line-height:1.1;margin:.4rem 0 1rem}
-  .about .lede{color:var(--ink2);max-width:36rem}
+  .about .lede{color:var(--ink2);max-width:36rem;margin:0 0 .8rem}
   .about-cards{display:grid;gap:1rem}
   .privacy-more summary{cursor:pointer;font-weight:700;color:var(--terra);padding:.6rem 0;list-style:none}
   .privacy-more summary::-webkit-details-marker{display:none}
   .privacy-more summary::after{content:" +"}
-  .privacy-more[open] summary::after{content:" −"}
+  .privacy-more[open] summary::after{content:" ×"}
   .plans-extras{grid-template-columns:repeat(3,minmax(0,1fr))}
   @media(max-width:900px){.plans-extras{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -701,14 +710,14 @@
       <div>
         <p class="kicker rv">OwnerFirst · Proudly Canadian</p>
         <h1 class="rv" style="--d:1">Get found. <span class="hl">Get more business.</span></h1>
-        <p class="sub rv" style="--d:2">Your phone number, Google profile, reviews, and website, <strong>set up and managed for 1–5 person Ontario businesses</strong>. Flat CAD pricing. No contracts. One shop per trade per area.</p>
+        <p class="sub rv" style="--d:2">Your phone number, Google profile, reviews, and website, <strong>set up and managed for 1 to 5 person Ontario businesses</strong>. Flat CAD pricing. No contracts. One shop per trade per area.</p>
         <div class="cta-row rv" style="--d:3">
           <a class="btn btn-terra" href="#self-check">Start the 2-minute self-check</a>
           <a class="btn btn-ghost" href="tel:+15199378717">Call our live demo line: 519-937-8717</a>
         </div>
         <p class="cta-note rv" style="--d:4">Free · no sign-up · plain English · no hard sell</p>
-        <p class="answer-line rv" style="--d:5">OwnerFirst sets up and runs Google profiles, review requests, missed-call text-back and booking for 1–5 person trades in London, Brampton, Kitchener-Waterloo and Ottawa, Ontario, from CA$199 a month.</p>
-        <div><a class="proof-chip" href="#work"><span>Our own Shopify shoe brand, <b>Brenne Beau</b>, runs on the same system ↓</span></a></div>
+        <p class="answer-line rv" style="--d:5">OwnerFirst sets up and runs Google profiles, review requests, missed-call text-back and booking for 1 to 5 person trades in London, Brampton, Kitchener-Waterloo and Ottawa, Ontario, from CA$199 a month.</p>
+        <div><a class="proof-chip" href="#work"><span>Current client: <b>Mazrad Constructions Inc.</b> · Brands we’ve built: <b>Brenne Beau</b> ↓</span></a></div>
       </div>
       <div>
         <div class="system-card" id="systemCard" aria-label="What OwnerFirst sets up and manages">
@@ -807,7 +816,9 @@
       <div class="rv">
         <p class="kicker">Who we are</p>
         <h2>Founder-run, <span class="hl">and one client per trade per area.</span></h2>
-        <p class="lede">OwnerFirst is run by an integration engineer with more than 10 years connecting business systems. We run our own Shopify shoe brand, Brenne Beau, on the same monthly system we sell.</p>
+        <p class="lede">OwnerFirst is run by Mohammad Ehteshum-ul Hoq (Nion Hoq), an integration engineer with more than 10 years in IT and over 7 years connecting supply-chain systems for retailers, suppliers and distributors.</p>
+        <p class="lede"><b>Current client:</b> Mazrad Constructions Inc., on an ongoing monthly retainer.</p>
+        <p class="lede"><b>Brands we’ve built and run:</b> Brenne Beau, a Shopify shoe brand that runs on the same monthly system we sell.</p>
         <p class="lede">We work with one plumber, one electrician and one HVAC shop in each city, so we never set you up against the shop down the road.</p>
         <p class="clientline">LONDON · BRAMPTON · KITCHENER-WATERLOO · OTTAWA</p>
       </div>
@@ -820,9 +831,11 @@
           <p class="pc-sub" style="margin-top:.9rem">Nothing is rented. Month to month, cancel anytime, no fee.</p>
         </div>
         <div class="partner-card">
-          <div class="pc-label">Is your area open?</div>
-          <p class="pc-sub">The self-check tells you in step one.</p>
-          <a class="btn btn-terra btn-sm" href="#self-check" style="margin-top:1rem">Start the self-check</a>
+          <div class="pc-label">The founder's background</div>
+          <ul class="own-list">
+            <li>10+ years in IT</li><li>7+ years in EDI and supply-chain integration</li><li>X12 and EDIFACT</li><li>AS2 and SFTP</li><li>SAP MM and SD</li><li>Vendor onboarding</li>
+          </ul>
+          <p class="pc-sub" style="margin-top:.9rem">M.Eng · PMP · AWS Cloud Practitioner · AWS AI Practitioner · RHCSA</p>
         </div>
       </div>
     </div>
@@ -840,7 +853,7 @@
           <tbody>
             <tr><th scope="row">Monthly</th><td><b>CA$199</b>/mo</td><td class="pro"><b>CA$299</b>/mo</td><td><b>CA$499</b>/mo</td></tr>
             <tr><th scope="row">Setup, one time</th><td>From CA$500</td><td class="pro">From CA$500</td><td>From CA$500</td></tr>
-            <tr><th scope="row">Best for</th><td>1–5 person shops that need to show up on Google and get reviews</td><td class="pro">Crews missing calls while on jobs</td><td>Crews that want follow-up run for them, end to end</td></tr>
+            <tr><th scope="row">Best for</th><td>1 to 5 person shops that need to show up on Google and get reviews</td><td class="pro">Crews missing calls while on jobs</td><td>Crews that want follow-up run for them, end to end</td></tr>
             <tr><th scope="row">What’s included</th><td>Google profile set up and kept current, review requests to every customer, a plain-English monthly report</td><td class="pro">Everything in Essential, plus missed-call text-back, two-way texting, calendar booking, confirmations and reminders, emergency-word alerts</td><td>Everything in Pro, plus past-customer follow-up campaigns, priority tuning, and one short promo video a month</td></tr>
             <tr><th scope="row">Guarantee covers</th><td>Google profile live, review requests sending</td><td class="pro">Plus missed-call text-back</td><td>Same as Pro</td></tr>
             <tr><th scope="row">Texts</th><td>Review requests. We tell you before any extra charge.</td><td class="pro">Up to 1,500 a month. We tell you before any extra charge.</td><td>We tell you before any extra charge.</td></tr>
@@ -852,7 +865,6 @@
       <div class="plans-extras rv">
         <p><strong>Want calls answered too?</strong> Add phone answering (FirstRing) to any plan: 500 minutes for CA$199, 1,000 minutes for CA$299, or 2,000 minutes for CA$499 a month. Extra minutes are CA$0.20 each, and we tell you before you reach your limit.</p>
         <p><strong>Short promo videos.</strong> A short video for your Google profile and social pages, CA$199 each, or CA$99 a month for a new one every month. Complete includes one a month.</p>
-        <p><strong>Not included:</strong> paid ad spend, and custom software builds.</p>
       </div>
     </div>
 
@@ -960,6 +972,7 @@
         <details class="rv"><summary>Why do small trades lose jobs?</summary><div class="a">Usually four small gaps, not one big one: hard to find on Google, not enough recent reviews, slow replies to calls and enquiries, and follow-up that depends on the owner remembering. Customers book whoever answers first and looks most trusted.</div></details>
         <details class="rv"><summary>How do I get started?</summary><div class="a">Take the free 2-minute self-check at the top of this page. Then ask for the free audit, a visual report by email. If you want to go ahead, you get a fixed setup price in writing, and most setups are live in 5 to 7 days.</div></details>
         <details class="rv"><summary>What's the difference between the self-check, the free audit and the CA$495 Options Audit?</summary><div class="a">The self-check takes two minutes and uses only your own answers. The free audit is a visual report by email on how you look today and where jobs are leaking. The optional CA$495 Options Audit is for a messy setup, like suspended or duplicate listings or a broken site: a full written plan with exact scope and costs, credited in full toward setup if you start within 30 days.</div></details>
+        <details class="rv"><summary>What is not included in OwnerFirst plans?</summary><div class="a">Paid ad spend and custom software builds are not included in any plan. If you run ads, you pay the ad platform directly, and we make sure the calls and enquiries they bring are answered and followed up.</div></details>
         <details class="rv"><summary>Can you answer my phone calls too?</summary><div class="a">Yes. Pro and Complete text back every missed call. To have calls answered, add phone answering (FirstRing) to any plan: 500, 1,000 or 2,000 minutes a month for CA$199, CA$299 or CA$499. Extra minutes are CA$0.20 each, and we tell you before you reach your limit.</div></details>
         <details class="rv"><summary>Do I keep my phone number?</summary><div class="a">Yes. Calls you don't pick up forward to your OwnerFirst line, and one phone code turns that off. If you cancel, we export your contacts and message history within 14 days.</div></details>
         <details class="rv"><summary>Do I own everything?</summary><div class="a">Yes: your phone number, domain, website, Google Business Profile, reviews, calendar and customer list. Nothing is rented.</div></details>
@@ -969,7 +982,7 @@
         <details class="rv"><summary>Do you work with Shopify stores?</summary><div class="a">Yes, as a separate fixed-scope job: catalogue cleanup, discount codes, test orders and a clean handover. Packages are CA$499, CA$899 and CA$1,499.</div></details>
         <details class="rv"><summary>How is this different from DIY tools or an agency?</summary><div class="a">DIY tools leave the work with you, and agencies often split it across vendors with unclear scope. OwnerFirst is one system, set up and run for you, at flat prices on this page, with a person reviewing real enquiries every month.</div></details>
         <details class="rv"><summary>Is this software I have to run myself?</summary><div class="a">No. We set up the tools behind the scenes and manage them for you. You approve the words, services and offers.</div></details>
-        <details class="rv"><summary>Where are you based, and how do I reach you?</summary><div class="a">OwnerFirst is proudly Canadian and based in Ontario, with the head office at 2309 Embleton Road, Brampton. Email info@ownerfirst.ca, try our live demo line at 519-937-8717, or start with the self-check on this page.</div></details>
+        <details class="rv"><summary>Where are you based, and how do I reach you?</summary><div class="a">OwnerFirst is proudly Canadian, founded by Mohammad Ehteshum-ul Hoq (Nion Hoq), and based in Ontario, with the head office at 2309 Embleton Road, Brampton. Email info@ownerfirst.ca, try our live demo line at 519-937-8717, or start with the self-check on this page.</div></details>
       </div>
     </div>
   </section>
@@ -1014,7 +1027,7 @@
 
 <footer><div class="wrap foot">
   <a class="wordmark" href="#top" style="font-size:1.1rem" aria-label="OwnerFirst, back to top"><svg class="hb-logo" viewBox="-90 -90 948 934" aria-hidden="true" focusable="false"><g transform="translate(-70 -82)"><g class="hb-wings"><path class="hb-p1" d="M70 316 C190 296 330 352 432 452 L424 500 C300 478 160 410 70 316 Z"/><path class="hb-p2" d="M163 183 C290 222 392 318 440 452 L428 472 C330 410 230 320 163 183 Z"/><path class="hb-p3" d="M310 82 C420 172 494 288 496 392 L440 454 C382 356 316 232 310 82 Z"/></g><path class="hb-body" d="M496 392 C540 361 594 355 630 368 L658 382 C645 472 585 598 468 672 L410 836 L372 772 L280 810 C314 736 352 690 370 640 C388 560 410 495 440 454 Z"/><path class="hb-beak" d="M646 300 L838 242 L658 344 Z"/><path class="hb-eye" fill-rule="evenodd" d="M577 318 A45 45 0 1 0 667 318 A45 45 0 1 0 577 318 Z M621 316 A9.5 9.5 0 1 0 640 316 A9.5 9.5 0 1 0 621 316 Z"/></g></svg>Owner<em>First</em></a>
-  <span>Marketing and automation, managed for 1–5 person businesses · Proudly Canadian</span>
+  <span>Marketing and automation, managed for 1 to 5 person businesses · Proudly Canadian</span>
   <span><a href="#privacy">Privacy Policy</a> · <a href="mailto:info@ownerfirst.ca">info@ownerfirst.ca</a> · 2309 Embleton Road, Brampton ON L6Y 0G2</span>
   <!-- Google Business Profile link goes here once the London and Brampton service-area profile is verified:
   <span><a href="GOOGLE-PROFILE-LINK">Find OwnerFirst on Google: London and Brampton</a></span> -->

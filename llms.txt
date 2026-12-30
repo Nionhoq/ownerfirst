@@ -38,9 +38,15 @@ If, 60 days after signing, anything the client's plan covers is not working, Own
 
 The client owns their phone number, domain, website, Google Business Profile, reviews, calendar and customer list. On cancelling, call forwarding is turned off with one phone code, and contacts and message history are exported within 14 days.
 
-## Proof
+## Founder
 
-- Brenne Beau, OwnerFirst's own Shopify shoe brand, runs on the same monthly system.
+- Mohammad Ehteshum-ul Hoq (Nion Hoq), integration engineer: 10+ years in IT and 7+ years in EDI and supply-chain integration (X12, EDIFACT, AS2/SFTP, SAP MM/SD, vendor onboarding).
+- Credentials: M.Eng, PMP, AWS Cloud Practitioner, AWS AI Practitioner, RHCSA.
+
+## Clients and proof
+
+- Mazrad Constructions Inc., current client on an ongoing monthly retainer.
+- Brands built and run: Brenne Beau, a Shopify shoe brand that runs on the same monthly system.
 
 ## Contact
 
