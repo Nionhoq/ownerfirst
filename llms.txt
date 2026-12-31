@@ -22,8 +22,8 @@ OwnerFirst sets up and runs Google profiles, review requests, missed-call text-b
 ## Pricing (CAD)
 
 - Essential: CA$199 a month. Google profile, review requests, monthly report.
-- Pro: CA$299 a month. Essential plus missed-call text-back, two-way texting, booking, reminders and emergency-word alerts.
-- Complete: CA$499 a month. Pro plus past-customer campaigns, priority tuning and one promo video a month.
+- Pro: CA$399 a month. Essential plus missed-call text-back, two-way texting, booking, reminders and emergency-word alerts.
+- Complete: CA$599 a month. Pro plus past-customer campaigns, priority tuning and one promo video a month.
 - Setup: from CA$500, with the final price in writing before payment.
 - Phone answering add-on: 500, 1,000 or 2,000 minutes for CA$199, CA$299 or CA$499 a month. Extra minutes CA$0.20 each.
 - Promo videos: CA$199 each, or CA$99 a month for a new one every month.
