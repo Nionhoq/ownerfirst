@@ -67,7 +67,7 @@
    "name": "How much does OwnerFirst cost?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Essential is CA$199 a month, Pro is CA$299 and Complete is CA$499. Setup starts at CA$500, with your final price in writing before you pay. Month to month, cancel anytime, no fee."
+    "text": "Essential is CA$199 a month, Pro is CA$299 and Complete is CA$499. Setup is CA$750, with your final price in writing before you pay. The first five founding clients pay CA$500 setup, upfront or spread at CA$100 a month. Month to month, cancel anytime, no fee."
    }
   },
   {
@@ -661,6 +661,16 @@
   .demo-steps{margin:1.1rem 0 1rem;padding-left:1.2rem;color:var(--ink2)}
   .demo-steps li{margin:.35rem 0}
   .demo-card a:not(.btn){color:var(--terra);font-weight:700}
+
+  /* Dec 31, 2026 funnel fixes: hero starts readable, decorative layer quieter, anchored content clears the fixed header */
+  .hero .rv{opacity:.45}
+  .hero .rv.in{opacity:1}
+  .zen-kanji{opacity:.04}
+  .zen-forest--far{opacity:.25}
+  .zen-forest--near{opacity:.12}
+  html{scroll-padding-top:6.5rem}
+  section[id],details{scroll-margin-top:6.5rem}
+  form.audit-form select{white-space:normal}
 </style>
 </head>
 <body>
@@ -805,7 +815,7 @@
                 <p class="sc-step">Step 5 of 5 · Your plan</p>
                 <div class="sc-out" id="scO5"></div>
                 <div style="margin-top:.9rem">
-                  <a id="scCheckout" class="sc-btn sc-go" style="display:block;text-align:center;text-decoration:none" href="https://buy.stripe.com/bJebJ06RGaau8Rj9ffafS04" target="_blank" rel="noopener">Start with Pro</a>
+                  <a id="scCheckout" class="sc-btn sc-go" style="display:block;text-align:center;text-decoration:none" href="https://buy.stripe.com/cNi9AS7VKfuO8RjgHHafS0a" target="_blank" rel="noopener">Start with Pro</a>
                   <p class="sc-fine">You sign the service agreement and get your intake form by email right after payment. Live in 7 days. You own your number, website, accounts and data.</p>
                 </div>
                 <div class="sc-cta">
@@ -889,7 +899,7 @@
           <thead><tr><th scope="col"><span class="sr">Plan detail</span></th><th scope="col">Essential</th><th scope="col" class="pro">Pro</th><th scope="col">Complete</th></tr></thead>
           <tbody>
             <tr><th scope="row">Monthly</th><td><b>CA$199</b>/mo</td><td class="pro"><b>CA$299</b>/mo</td><td><b>CA$499</b>/mo</td></tr>
-            <tr><th scope="row">Setup, one time</th><td>From CA$500</td><td class="pro">From CA$500</td><td>From CA$500</td></tr>
+            <tr><th scope="row">Setup, one time</th><td>CA$750</td><td class="pro">CA$750</td><td>CA$750</td></tr>
             <tr><th scope="row">Best for</th><td>1 to 5 person shops that need to show up on Google and get reviews</td><td class="pro">Crews missing calls while on jobs</td><td>Crews that want follow-up run for them, end to end</td></tr>
             <tr><th scope="row">What’s included</th><td>Google profile set up and kept current, review requests to every customer, a plain-English monthly report</td><td class="pro">Everything in Essential, plus missed-call text-back, two-way texting, calendar booking, confirmations and reminders, emergency-word alerts</td><td>Everything in Pro, plus past-customer follow-up campaigns, priority tuning, and one short promo video a month</td></tr>
             <tr><th scope="row">Guarantee covers</th><td>Google profile live, review requests sending</td><td class="pro">Plus missed-call text-back</td><td>Same as Pro</td></tr>
@@ -898,7 +908,7 @@
           </tbody>
         </table>
       </div>
-      <p class="plans-note rv">Your final setup price is in writing before you pay.</p>
+      <p class="plans-note rv">Your final setup price is in writing before you pay. Founding offer, first five clients from January 1, 2027: setup is CA$500, payable upfront or spread at CA$100 a month into your plan (5 payments, CA$500 total).</p>
       <div class="plans-extras rv">
         <p><strong>Want calls answered too?</strong> Add phone answering (FirstRing) to any plan: 500 minutes for CA$199, 1,000 minutes for CA$299, or 2,000 minutes for CA$499 a month. Extra minutes are CA$0.20 each, and we tell you before you reach your limit.</p>
         <p><strong>Short promo videos.</strong> A short video for your Google profile and social pages, CA$199 each, or CA$99 a month for a new one every month. Complete includes one a month.</p>
@@ -952,7 +962,7 @@
               <li>Where follow-up is likely leaking jobs</li>
               <li>What to fix first, including “nothing, you’re fine”</li>
             </ul>
-            <p style="color:#a39a8b;font-size:.92rem;margin-top:1.2rem">Most owners go straight from the free audit to a setup quote, from CA$500. If your existing setup is messy, we’ll suggest the CA$495 Options Audit first: a full diagnostic, credited in full toward setup within 30 days.</p>
+            <p style="color:#a39a8b;font-size:.92rem;margin-top:1.2rem">Most owners go straight from the free audit to a setup quote, from CA$750 (founding clients, CA$500). If your existing setup is messy, we’ll suggest the CA$495 Options Audit first: a full diagnostic, credited in full toward setup within 30 days.</p>
             <p style="color:#cfc9bd;font-size:.92rem;margin-top:.9rem;border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.85rem 1rem;background:rgba(255,255,255,.05)"><strong style="color:#fff">60-Day Working-or-Free Guarantee:</strong> every plan comes with it, for the items that plan covers. <a href="#guarantee" style="color:var(--green-bright);font-weight:700">See the guarantee ↑</a></p>
             <div class="preview-card" aria-label="Live preview of your audit report cover">
               <div class="pv-label">LIVE PREVIEW · YOUR REPORT COVER</div>
@@ -972,9 +982,9 @@
               <div><label for="fSite">Business website<input id="fSite" name="website" type="text" inputmode="url" maxlength="200" placeholder="yourshop.ca, or 'none yet'" required /></label></div>
               <div><label for="fNeed">Biggest headache right now?
                 <select id="fNeed" name="need">
-                  <option value="Not getting found on Google">Not getting found on Google</option>
+                  <option value="Not getting found on Google">Not found on Google</option>
                   <option value="Not enough reviews / trust">Not enough reviews / trust</option>
-                  <option value="Enquiries not followed up fast enough">Enquiries not followed up fast enough</option>
+                  <option value="Enquiries not followed up fast enough">Enquiries not followed up</option>
                   <option value="Website not bringing enquiries">Website not bringing enquiries</option>
                   <option value="No time to do marketing at all">No time to do marketing at all</option>
                   <option value="Not sure, just want the audit">Not sure, just want the audit</option>
@@ -1004,7 +1014,7 @@
       <h2 class="rv" style="text-align:center">Everything else, in plain words</h2>
       <div class="faq">
         <details class="rv"><summary>What does OwnerFirst do?</summary><div class="a">OwnerFirst sets up and runs Google profiles, review requests, missed-call text-back and online booking for 1 to 5 person trades and local shops in London, Brampton, Mississauga, Kitchener-Waterloo and Ottawa, Ontario. You approve the words. We run it every month.</div></details>
-        <details class="rv"><summary>How much does OwnerFirst cost?</summary><div class="a">Essential is CA$199 a month, Pro is CA$299 and Complete is CA$499. Setup starts at CA$500, with your final price in writing before you pay. Month to month, cancel anytime, no fee.</div></details>
+        <details class="rv"><summary>How much does OwnerFirst cost?</summary><div class="a">Essential is CA$199 a month, Pro is CA$299 and Complete is CA$499. Setup is CA$750, with your final price in writing before you pay. The first five founding clients pay CA$500 setup, upfront or spread at CA$100 a month. Month to month, cancel anytime, no fee.</div></details>
         <details class="rv"><summary>What is included in each plan?</summary><div class="a">Essential: your Google profile set up and kept current, review requests to every customer, and a plain-English monthly report. Pro adds missed-call text-back, two-way texting, calendar booking, confirmations, reminders and emergency-word alerts. Complete adds past-customer follow-up campaigns, priority tuning and one short promo video a month.</div></details>
         <details class="rv"><summary>Why do small trades lose jobs?</summary><div class="a">Usually four small gaps, not one big one: hard to find on Google, not enough recent reviews, slow replies to calls and enquiries, and follow-up that depends on the owner remembering. Customers book whoever answers first and looks most trusted.</div></details>
         <details class="rv"><summary>How do I get started?</summary><div class="a">Take the free 2-minute self-check at the top of this page. Then ask for the free audit, a visual report by email. If you want to go ahead, you get a fixed setup price in writing, and most setups are live in 5 to 7 days.</div></details>
@@ -1225,10 +1235,10 @@
   "use strict";
   var root=document.getElementById("scForm"); if(!root) return;
   var ENDPOINT="https://formsubmit.co/ajax/93189b0f1963eaf254411c6e7ef2ea66";
-  var FOUNDING_OPEN=true; /* Founding offer (first five clients, from Jan 1, 2027): checkout uses the founding links (plan + setup spread at CA$100/mo). Set to false to switch every checkout button to the standard links (plan + CA$500 setup). */
+  var FOUNDING_OPEN=true; /* Founding offer (first five clients, from Jan 1, 2027): checkout uses the founding links (plan + CA$500 founding setup spread at CA$100/mo, 5 instalments). Set to false to switch every checkout button to the standard links (plan + CA$750 setup). */
   var CHECKOUT_LINKS={
-    founding:{Essential:"https://buy.stripe.com/14AeVca3S0zU1oR0IJafS03",Pro:"https://buy.stripe.com/bJebJ06RGaau8Rj9ffafS04",Complete:"https://buy.stripe.com/14AaEWb7W0zUaZr8bbafS05"},
-    standard:{Essential:"https://buy.stripe.com/6oU28qcc0bey6JbfDDafS01",Pro:"https://buy.stripe.com/5kQbJ0ek8dmGffH2QRafS00",Complete:"https://buy.stripe.com/8x29AS4Jy4Qa5F78bbafS02"}
+    founding:{Essential:"https://buy.stripe.com/fZuaEWfoc3M66JbcrrafS09",Pro:"https://buy.stripe.com/cNi9AS7VKfuO8RjgHHafS0a",Complete:"https://buy.stripe.com/28E6oG7VKgyS7NfajjafS0b"},
+    standard:{Essential:"https://buy.stripe.com/3cI9AS4Jy4Qa1oRbnnafS06",Pro:"https://buy.stripe.com/6oU9AS4Jy96qd7zbnnafS07",Complete:"https://buy.stripe.com/8x2fZgfoc3M68Rj777afS08"}
   };
   var KEY="of-selfcheck-v1";
   var CONSENT_V="v1 (Dec 2026)";
@@ -1303,7 +1313,7 @@
     $("scO3").innerHTML='<div class="sc-ring-row"><svg class="sc-ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="42"/><circle class="fg" id="scRfg" cx="50" cy="50" r="42" stroke-dasharray="263.9" stroke-dashoffset="'+(263.9*(1-lastScore/10))+'"/><text x="50" y="50">'+c.score+'</text></svg><div><small>Front-desk readiness, out of 10</small><b style="font-size:1.2rem">Biggest gap: '+esc(c.gap.k.toLowerCase())+'</b></div></div>';
     requestAnimationFrame(function(){var r=$("scRfg");if(r)r.style.strokeDashoffset=263.9*(1-c.score/10)}); lastScore=c.score;
     $("scO4").innerHTML='<small>Your connection path</small><b style="font-size:1.15rem">'+esc(st.phone)+' + '+esc(st.booking)+'</b><small>'+esc(pa.p)+' '+esc(pa.b)+' Usually live in 5 to 7 days.</small>';
-    $("scO5").innerHTML='<small>Recommended plan</small><b>'+c.tier+', CA$'+c.price+'/mo</b><small>'+esc(c.why)+(c.addOn?' You miss 10 or more calls a week, so phone answering (FirstRing, from CA$199/mo) may be worth adding.':'')+'<br><br>Your #1 fix: '+esc(c.top)+'. Readiness '+c.score+'/10. Estimated '+money(c.risk)+' a month at risk. Plus one-time setup from CA$500.</small>';
+    $("scO5").innerHTML='<small>Recommended plan</small><b>'+c.tier+', CA$'+c.price+'/mo</b><small>'+esc(c.why)+(c.addOn?' You miss 10 or more calls a week, so phone answering (FirstRing, from CA$199/mo) may be worth adding.':'')+'<br><br>Your #1 fix: '+esc(c.top)+'. Readiness '+c.score+'/10. Estimated '+money(c.risk)+' a month at risk. Plus one-time setup: '+(FOUNDING_OPEN?'CA$500 founding price for the first five clients, upfront or spread at CA$100/mo. Standard setup is CA$750.':'CA$750.')+'</small><small style="display:block;margin-top:.6rem">How the estimate works: about '+Math.round(c.mo)+' missed calls a month at '+money(st.job)+' a job, counting only the share you marked as real jobs ('+st.lead+'%) and the share of those that would book ('+st.book+'%).</small>';
     var co=$("scCheckout");
     if(co){var cset=FOUNDING_OPEN?CHECKOUT_LINKS.founding:CHECKOUT_LINKS.standard;co.href=cset[c.tier]||cset.Pro;co.textContent="Start with "+(cset[c.tier]?c.tier:"Pro");}
     countTo(c.risk);
