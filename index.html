@@ -804,6 +804,10 @@
               <div class="sc-screen" data-s="5" hidden>
                 <p class="sc-step">Step 5 of 5 · Your plan</p>
                 <div class="sc-out" id="scO5"></div>
+                <div style="margin-top:.9rem">
+                  <a id="scCheckout" class="sc-btn sc-go" style="display:block;text-align:center;text-decoration:none" href="https://buy.stripe.com/bJebJ06RGaau8Rj9ffafS04" target="_blank" rel="noopener">Start with Pro</a>
+                  <p class="sc-fine">You sign the service agreement and get your intake form by email right after payment. Live in 7 days. You own your number, website, accounts and data.</p>
+                </div>
                 <div class="sc-cta">
                   <div><b>Call our live demo line</b><br><a href="tel:+15199378717">519-937-8717</a></div>
                   <div><b>Email me my results</b>
@@ -1221,6 +1225,11 @@
   "use strict";
   var root=document.getElementById("scForm"); if(!root) return;
   var ENDPOINT="https://formsubmit.co/ajax/93189b0f1963eaf254411c6e7ef2ea66";
+  var FOUNDING_OPEN=true; /* Founding offer (first five clients, from Jan 1, 2027): checkout uses the founding links (plan + setup spread at CA$100/mo). Set to false to switch every checkout button to the standard links (plan + CA$500 setup). */
+  var CHECKOUT_LINKS={
+    founding:{Essential:"https://buy.stripe.com/14AeVca3S0zU1oR0IJafS03",Pro:"https://buy.stripe.com/bJebJ06RGaau8Rj9ffafS04",Complete:"https://buy.stripe.com/14AaEWb7W0zUaZr8bbafS05"},
+    standard:{Essential:"https://buy.stripe.com/6oU28qcc0bey6JbfDDafS01",Pro:"https://buy.stripe.com/5kQbJ0ek8dmGffH2QRafS00",Complete:"https://buy.stripe.com/8x29AS4Jy4Qa5F78bbafS02"}
+  };
   var KEY="of-selfcheck-v1";
   var CONSENT_V="v1 (Dec 2026)";
   var opts={scTeam:["Solo","2 to 3","4 to 5"],scGbp:["Claimed and complete","Claimed, not complete","Not claimed","Not sure"],scRev:["5 or more","1 to 4","None"],scAsk:["Always","Sometimes","Never"],scReply:["All","Some","None"],scPhone:["Personal cell","Business cell","Landline","VoIP"],scBooking:["Paper","Google Calendar","Jobber","Housecall Pro","None"]};
@@ -1295,6 +1304,8 @@
     requestAnimationFrame(function(){var r=$("scRfg");if(r)r.style.strokeDashoffset=263.9*(1-c.score/10)}); lastScore=c.score;
     $("scO4").innerHTML='<small>Your connection path</small><b style="font-size:1.15rem">'+esc(st.phone)+' + '+esc(st.booking)+'</b><small>'+esc(pa.p)+' '+esc(pa.b)+' Usually live in 5 to 7 days.</small>';
     $("scO5").innerHTML='<small>Recommended plan</small><b>'+c.tier+', CA$'+c.price+'/mo</b><small>'+esc(c.why)+(c.addOn?' You miss 10 or more calls a week, so phone answering (FirstRing, from CA$199/mo) may be worth adding.':'')+'<br><br>Your #1 fix: '+esc(c.top)+'. Readiness '+c.score+'/10. Estimated '+money(c.risk)+' a month at risk. Plus one-time setup from CA$500.</small>';
+    var co=$("scCheckout");
+    if(co){var cset=FOUNDING_OPEN?CHECKOUT_LINKS.founding:CHECKOUT_LINKS.standard;co.href=cset[c.tier]||cset.Pro;co.textContent="Start with "+(cset[c.tier]?c.tier:"Pro");}
     countTo(c.risk);
     document.querySelectorAll(".sc-calc[data-c]").forEach(function(e){var n=e.getAttribute("data-c");e.classList.toggle("live",(n==="2"&&st.s===2)||(n==="3"&&st.s===3)||(n==="5"&&st.s>=4))});
     $("scM2").innerHTML=c.missed+' missed a week × 4.33 = <strong>'+c.mo.toFixed(1)+'</strong> a month<br>× '+st.lead+'% real jobs = <strong>'+c.leads.toFixed(1)+'</strong><br>× '+st.book+'% would book = <strong>'+c.jobs.toFixed(1)+'</strong> jobs<br>× '+money(st.job)+' average job = <strong>'+money(c.risk)+' a month</strong>';
